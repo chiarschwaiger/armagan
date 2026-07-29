@@ -1,0 +1,93 @@
+.bodoni-moda-<uniquifier> {
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+#wrapper {
+	width: 1024px;
+	background-color: #9D825D;
+	margin: auto;
+	padding: 15px;
+}
+
+body {
+	color: #white;
+	background-image: url(../images/background.png);
+	background-repeat: repeat;
+}
+
+h1 {
+	color: white;
+	font-family: "Bodoni Moda", serif;
+	text-align: center;
+}
+
+p {
+	font-family: "Bodoni Moda", serif;
+	color: white;
+	text-align: center;
+	font-size: 24px;
+}
+
+.pulse {
+	animation: pulse 3s linear infinite;
+}
+
+a {
+	color: #F5F5DC;
+	text-decoration: none;
+}
+
+/* Handy-Ansicht */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+	font-size: 20px;
+}
+
+.video-container{
+    width:100%;
+    max-width:700px;
+    margin:20px auto;
+    aspect-ratio:16/9;
+}
+
+.video-container iframe{
+    width:100%;
+    height:100%;
+    border:none;
+    border-radius:15px;
+}
